@@ -13,5 +13,7 @@ namespace LucasHood09._09._25
         public string Apellido { get; set; } = string.Empty;
         public string? Nombre { get; set; }
         public int DNI { get; set; }
+
+        public bool Activo { get; set; }
     }
 }
