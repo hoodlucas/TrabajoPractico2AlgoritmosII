@@ -31,11 +31,9 @@
             dgvAlumnos = new DataGridView();
             label1 = new Label();
             txtNombre = new TextBox();
-            btnBuscar = new Button();
             lblDNI = new Label();
             txtDNI = new TextBox();
             btnLimpiar = new Button();
-            lblAgregar = new Label();
             txtAgregarNombre = new TextBox();
             txtAgregarDNI = new TextBox();
             txtAgregarApellido = new TextBox();
@@ -51,7 +49,6 @@
             txtModificarApellido = new TextBox();
             txtModificarDNI = new TextBox();
             txtModificarNombre = new TextBox();
-            lblModificar = new Label();
             ckbModificarActivo = new CheckBox();
             txtApellido = new TextBox();
             lblApellido = new Label();
@@ -62,6 +59,12 @@
             label13 = new Label();
             label14 = new Label();
             label15 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            label16 = new Label();
+            label17 = new Label();
+            lblDatosSeleccionados = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvAlumnos).BeginInit();
             gpbFiltros.SuspendLayout();
             SuspendLayout();
@@ -72,11 +75,11 @@
             dgvAlumnos.BackgroundColor = SystemColors.ActiveCaption;
             dgvAlumnos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvAlumnos.GridColor = SystemColors.Menu;
-            dgvAlumnos.Location = new Point(171, 281);
+            dgvAlumnos.Location = new Point(366, 61);
             dgvAlumnos.Name = "dgvAlumnos";
             dgvAlumnos.ReadOnly = true;
             dgvAlumnos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvAlumnos.Size = new Size(598, 278);
+            dgvAlumnos.Size = new Size(532, 526);
             dgvAlumnos.TabIndex = 0;
             dgvAlumnos.CellClick += dgvAlumnos_CellClick;
             // 
@@ -96,16 +99,6 @@
             txtNombre.Size = new Size(100, 23);
             txtNombre.TabIndex = 2;
             txtNombre.TextChanged += txtNombre_TextChanged;
-            // 
-            // btnBuscar
-            // 
-            btnBuscar.BackColor = SystemColors.ButtonHighlight;
-            btnBuscar.Location = new Point(171, 207);
-            btnBuscar.Name = "btnBuscar";
-            btnBuscar.Size = new Size(75, 23);
-            btnBuscar.TabIndex = 3;
-            btnBuscar.Text = "Buscar";
-            btnBuscar.UseVisualStyleBackColor = false;
             // 
             // lblDNI
             // 
@@ -128,7 +121,7 @@
             // 
             btnLimpiar.BackColor = SystemColors.ButtonHighlight;
             btnLimpiar.Font = new Font("Yu Gothic UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLimpiar.Location = new Point(426, 233);
+            btnLimpiar.Location = new Point(366, 618);
             btnLimpiar.Name = "btnLimpiar";
             btnLimpiar.Size = new Size(107, 42);
             btnLimpiar.TabIndex = 6;
@@ -136,19 +129,9 @@
             btnLimpiar.UseVisualStyleBackColor = false;
             btnLimpiar.Click += btnLimpiar_Click;
             // 
-            // lblAgregar
-            // 
-            lblAgregar.AutoSize = true;
-            lblAgregar.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblAgregar.Location = new Point(426, 34);
-            lblAgregar.Name = "lblAgregar";
-            lblAgregar.Size = new Size(107, 32);
-            lblAgregar.TabIndex = 7;
-            lblAgregar.Text = "Agregar";
-            // 
             // txtAgregarNombre
             // 
-            txtAgregarNombre.Location = new Point(366, 85);
+            txtAgregarNombre.Location = new Point(32, 342);
             txtAgregarNombre.Name = "txtAgregarNombre";
             txtAgregarNombre.PlaceholderText = "Nombre";
             txtAgregarNombre.Size = new Size(100, 23);
@@ -156,7 +139,7 @@
             // 
             // txtAgregarDNI
             // 
-            txtAgregarDNI.Location = new Point(366, 122);
+            txtAgregarDNI.Location = new Point(33, 380);
             txtAgregarDNI.Name = "txtAgregarDNI";
             txtAgregarDNI.PlaceholderText = "DNI";
             txtAgregarDNI.Size = new Size(100, 23);
@@ -164,7 +147,7 @@
             // 
             // txtAgregarApellido
             // 
-            txtAgregarApellido.Location = new Point(483, 85);
+            txtAgregarApellido.Location = new Point(149, 342);
             txtAgregarApellido.Name = "txtAgregarApellido";
             txtAgregarApellido.PlaceholderText = "Apellido";
             txtAgregarApellido.Size = new Size(100, 23);
@@ -173,7 +156,7 @@
             // btnAgregar
             // 
             btnAgregar.BackColor = SystemColors.ButtonHighlight;
-            btnAgregar.Location = new Point(448, 170);
+            btnAgregar.Location = new Point(148, 379);
             btnAgregar.Name = "btnAgregar";
             btnAgregar.Size = new Size(75, 23);
             btnAgregar.TabIndex = 14;
@@ -220,7 +203,7 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(133, 34);
+            label5.Location = new Point(127, 34);
             label5.Name = "label5";
             label5.Size = new Size(90, 32);
             label5.TabIndex = 19;
@@ -230,7 +213,7 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label6.Location = new Point(610, 116);
+            label6.Location = new Point(299, 479);
             label6.Name = "label6";
             label6.Size = new Size(34, 50);
             label6.TabIndex = 22;
@@ -240,7 +223,7 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label7.Location = new Point(610, 143);
+            label7.Location = new Point(299, 506);
             label7.Name = "label7";
             label7.Size = new Size(34, 50);
             label7.TabIndex = 21;
@@ -250,7 +233,7 @@
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label8.Location = new Point(610, 174);
+            label8.Location = new Point(299, 537);
             label8.Name = "label8";
             label8.Size = new Size(34, 50);
             label8.TabIndex = 20;
@@ -259,7 +242,7 @@
             // btnModificar
             // 
             btnModificar.BackColor = SystemColors.ButtonHighlight;
-            btnModificar.Location = new Point(751, 170);
+            btnModificar.Location = new Point(122, 582);
             btnModificar.Name = "btnModificar";
             btnModificar.Size = new Size(75, 23);
             btnModificar.TabIndex = 27;
@@ -269,7 +252,7 @@
             // 
             // txtModificarApellido
             // 
-            txtModificarApellido.Location = new Point(786, 85);
+            txtModificarApellido.Location = new Point(157, 497);
             txtModificarApellido.Name = "txtModificarApellido";
             txtModificarApellido.PlaceholderText = "Apellido";
             txtModificarApellido.Size = new Size(100, 23);
@@ -277,7 +260,7 @@
             // 
             // txtModificarDNI
             // 
-            txtModificarDNI.Location = new Point(669, 122);
+            txtModificarDNI.Location = new Point(40, 534);
             txtModificarDNI.Name = "txtModificarDNI";
             txtModificarDNI.PlaceholderText = "DNI";
             txtModificarDNI.Size = new Size(100, 23);
@@ -285,26 +268,16 @@
             // 
             // txtModificarNombre
             // 
-            txtModificarNombre.Location = new Point(669, 85);
+            txtModificarNombre.Location = new Point(40, 497);
             txtModificarNombre.Name = "txtModificarNombre";
             txtModificarNombre.PlaceholderText = "Nombre";
             txtModificarNombre.Size = new Size(100, 23);
             txtModificarNombre.TabIndex = 24;
             // 
-            // lblModificar
-            // 
-            lblModificar.AutoSize = true;
-            lblModificar.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblModificar.Location = new Point(721, 34);
-            lblModificar.Name = "lblModificar";
-            lblModificar.Size = new Size(125, 32);
-            lblModificar.TabIndex = 23;
-            lblModificar.Text = "Modificar";
-            // 
             // ckbModificarActivo
             // 
             ckbModificarActivo.AutoSize = true;
-            ckbModificarActivo.Location = new Point(786, 126);
+            ckbModificarActivo.Location = new Point(157, 538);
             ckbModificarActivo.Name = "ckbModificarActivo";
             ckbModificarActivo.Size = new Size(60, 19);
             ckbModificarActivo.TabIndex = 28;
@@ -332,7 +305,7 @@
             // 
             label9.AutoSize = true;
             label9.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label9.Location = new Point(610, 51);
+            label9.Location = new Point(299, 414);
             label9.Name = "label9";
             label9.Size = new Size(34, 50);
             label9.TabIndex = 32;
@@ -342,7 +315,7 @@
             // 
             label10.AutoSize = true;
             label10.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.Location = new Point(610, 78);
+            label10.Location = new Point(299, 441);
             label10.Name = "label10";
             label10.Size = new Size(34, 50);
             label10.TabIndex = 31;
@@ -398,12 +371,78 @@
             label15.TabIndex = 33;
             label15.Text = "|";
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(299, 224);
+            label2.Name = "label2";
+            label2.Size = new Size(34, 50);
+            label2.TabIndex = 42;
+            label2.Text = "|";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Location = new Point(299, 251);
+            label3.Name = "label3";
+            label3.Size = new Size(34, 50);
+            label3.TabIndex = 41;
+            label3.Text = "|";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.Location = new Point(299, 289);
+            label4.Name = "label4";
+            label4.Size = new Size(34, 50);
+            label4.TabIndex = 40;
+            label4.Text = "|";
+            // 
+            // label16
+            // 
+            label16.AutoSize = true;
+            label16.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label16.Location = new Point(299, 316);
+            label16.Name = "label16";
+            label16.Size = new Size(34, 50);
+            label16.TabIndex = 39;
+            label16.Text = "|";
+            // 
+            // label17
+            // 
+            label17.AutoSize = true;
+            label17.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label17.Location = new Point(299, 347);
+            label17.Name = "label17";
+            label17.Size = new Size(34, 50);
+            label17.TabIndex = 38;
+            label17.Text = "|";
+            // 
+            // lblDatosSeleccionados
+            // 
+            lblDatosSeleccionados.AutoSize = true;
+            lblDatosSeleccionados.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblDatosSeleccionados.Location = new Point(32, 432);
+            lblDatosSeleccionados.Name = "lblDatosSeleccionados";
+            lblDatosSeleccionados.Size = new Size(246, 32);
+            lblDatosSeleccionados.TabIndex = 43;
+            lblDatosSeleccionados.Text = "Datos seleccionados";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.LightBlue;
-            ClientSize = new Size(941, 585);
+            ClientSize = new Size(936, 672);
+            Controls.Add(lblDatosSeleccionados);
+            Controls.Add(label2);
+            Controls.Add(label3);
+            Controls.Add(label4);
+            Controls.Add(label16);
+            Controls.Add(label17);
             Controls.Add(label11);
             Controls.Add(label12);
             Controls.Add(label13);
@@ -418,7 +457,6 @@
             Controls.Add(txtModificarApellido);
             Controls.Add(txtModificarDNI);
             Controls.Add(txtModificarNombre);
-            Controls.Add(lblModificar);
             Controls.Add(label6);
             Controls.Add(label7);
             Controls.Add(label8);
@@ -428,11 +466,9 @@
             Controls.Add(txtAgregarApellido);
             Controls.Add(txtAgregarDNI);
             Controls.Add(txtAgregarNombre);
-            Controls.Add(lblAgregar);
             Controls.Add(btnLimpiar);
             Controls.Add(txtDNI);
             Controls.Add(lblDNI);
-            Controls.Add(btnBuscar);
             Controls.Add(txtNombre);
             Controls.Add(label1);
             Controls.Add(dgvAlumnos);
@@ -451,11 +487,9 @@
         private DataGridView dgvAlumnos;
         private Label label1;
         private TextBox txtNombre;
-        private Button btnBuscar;
         private Label lblDNI;
         private TextBox txtDNI;
         private Button btnLimpiar;
-        private Label lblAgregar;
         private TextBox txtAgregarNombre;
         private TextBox txtAgregarDNI;
         private TextBox txtAgregarApellido;
@@ -471,7 +505,6 @@
         private TextBox txtModificarApellido;
         private TextBox txtModificarDNI;
         private TextBox txtModificarNombre;
-        private Label lblModificar;
         private CheckBox ckbModificarActivo;
         private TextBox txtApellido;
         private Label lblApellido;
@@ -482,5 +515,11 @@
         private Label label13;
         private Label label14;
         private Label label15;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private Label label16;
+        private Label label17;
+        private Label lblDatosSeleccionados;
     }
 }
